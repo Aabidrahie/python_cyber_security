@@ -1,0 +1,4 @@
+cryptography
+yara-python
+requests
+beautifulsoup4
