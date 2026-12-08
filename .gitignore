@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.key
+*.enc
+*.exe
+.env
+venv/
