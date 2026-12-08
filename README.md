@@ -1,6 +1,72 @@
-# Python Cyber Security
+# Python for Cybersecurity
 
-A collection of Python scripts and exercises covering cybersecurity, cryptography, malware analysis, file handling, socket programming, web scraping, and web security automation.
+A structured, hands-on repository of Python scripts covering core programming fundamentals through cybersecurity automation, networking, cryptography, and malware analysis.
+
+## Sequential Learning Path (01 to 06)
+
+Follow the modules in order from `01` to `06`:
+
+### 1. Python Basics (`01_python_basics/`)
+Introductory Python scripts covering control flow, functions, and core algorithms (`hello.py`, `calculator.py`, `factorial.py`, `gradesys.py`, `leapyear.py`, `prime.py`, `sorting.py`, `practice.py`, `xyz.py`).
+
+### 2. File Handling & Logs (`02_file_handling_and_logs/`)
+Covers file operations, log parsing, and regular expressions for security log analysis:
+- **Log Analysis:** `analyse_logs.py`, `ipcount.py`, `regex.py`, `regexuniqueips.py`
+- **File Operations:** `creatingfiles.py`
+
+### 3. Socket Programming & Networking (`03_socket_programming_and_networking/`)
+Network programming, port scanning, banner grabbing, and DNS utilities using Python's `socket` and `threading` modules:
+- **Port Scanning & Banner Grabbing:** `portscanner.py`, `portscanner1.py`, `bannergrabbing.py`, `bannergrabbing1.py`, `portscanning_bannergrabbing.py`, `bgthrdngexcptn.py` (multithreaded scanner with exception handling)
+- **Sockets, Auth & Brute Force:** `server.py`, `serversetup.py`, `udpserver.py`, `auth.py`, `bruteforce.py`
+- **DNS Lookup (`dns_lookup.py`):** Newly added CLI tool using `argparse` and `socket` with error handling to perform forward (`--forward` / `-f`) and reverse (`--reverse` / `-r`) DNS lookups.
+
+### 4. Web Scraping & Security Automation (`04_web_scraping_and_security_automation/`)
+Scripts for extracting web data, automating HTTP requests (`requests` / `urllib`), and checking web security posture:
+- **HTTP Automation:** `get_request_using_request.py`, `post_request_using_request.py`, `post_request.py`, `practice.py`
+- **HTTP Security Headers Checker:** Newly added CLI tool to inspect target URLs for key HTTP security headers.
+
+### 5. Cryptography (`05_cryptography/`)
+Scripts focused on cryptography fundamentals, including the newly added **SHA-256 hashing utility** for hashing strings and files.
+
+### 6. Malware Analysis (`06_malware_analysis/`)
+Scripts for malware analysis workflows and YARA-based detection, including the newly added **IOC extractor script** for extracting indicators of compromise.
+
+## Setup Instructions
+
+1. Clone the repository and navigate into the project folder:
+   ```bash
+   cd python_cyber_security
+   ```
+
+2. (Optional) Create and activate a virtual environment:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Usage Examples
+
+Perform a forward or reverse DNS lookup:
+```bash
+python 03_socket_programming_and_networking/dns_lookup.py --forward example.com
+python 03_socket_programming_and_networking/dns_lookup.py --reverse 8.8.8.8
+```
+
+Run the combined port scanner and banner grabber:
+```bash
+python 03_socket_programming_and_networking/portscanning_bannergrabbing.py
+```
+
+Count IP addresses in a log file:
+```bash
+python 02_file_handling_and_logs/ipcount.py
+```
+ and web security automation.
 
 ## Project Structure
 
